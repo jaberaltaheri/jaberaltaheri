@@ -1,103 +1,245 @@
-## number one👋
 
-<div align="center" width="50">
+<!-- ====================================================== -->
+<!-- JABER AL-TAHERI | GITHUB PROFILE README                 -->
+<!-- GitHub: jaberaltaheri                                  -->
+<!-- ====================================================== -->
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" href="https://github.com/sp-xd" alt="Hello Coders" width="60%"/> <br>
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" href="https://github.com/sp-xd" alt="Workspace"  width="40%"/><br> 
+<div align="center">
 
-<details>
-<p><strong> <summary>  Busy coding & Vibing to :   </summary> </strong></p>
+<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" width="55%" alt="Hello Coders">
 
-[![Spotify](https://spotify-readme.sp-xd.vercel.app/api/spotify)](https://open.spotify.com/user/somnathpaul) <be>
+# 👋 Hello, I'm Jaber Al-Taheri
 
-</details>
+### Jaber Saleh Ali Jaber Al-Taheri
 
-![Totals Hits](https://komarev.com/ghpvc/?username=SP-XD&style=flat&color=orange&label=PROFILE+VIEWS)
-![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FSP-XD&count_bg=%2379C83D&title_bg=%23555555&icon=mediafire.svg&icon_color=%23E7E7E7&title=HITS&edge_flat=false)
-[![telegram badge](https://img.shields.io/badge/SP-XD-grey?style=flat&logo=telegram)](https://t.me/spxd007) <br>
-</div>
+**Cybersecurity Student | Software Developer | AI Research Enthusiast**
 
-<hr></hr>
+🇾🇪 Yemen
 
-![tools_I_use](https://img.shields.io/badge/-%F0%9F%9A%80%20Tools%20I%20use-orange)
-![semicolon](https://img.shields.io/badge/-%3A-orange)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=flat&logo=go&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-FFD43B?style=flat&logo=python&logoColor=darkgreen)
-![Javascript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
-![Json](https://img.shields.io/badge/json-5E5C5C?style=flat&logo=json&logoColor=white)
-![Html](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![Css](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Bash](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=flat&logo=GNU%20Bash&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white)
-![GNU/Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Vscode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=flat&logo=visual%20studio%20code&logoColor=white)
-![Sublime Text](https://img.shields.io/badge/sublime_text-%23575757.svg?&style=flat&logo=sublime-text&logoColor=important)
-![Neovim](https://img.shields.io/badge/NeoVim-%2357A143.svg?&style=flat&logo=neovim&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-ffca28?style=flat&logo=firebase&logoColor=black)
-![Sqlite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=flat&logo=git&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat&logo=Adobe%20Photoshop&logoColor=black)
-![Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF?style=flat&logo=Adobe%20Lightroom&logoColor=white)
-![Gimp](https://img.shields.io/badge/gimp-5C5543?style=flat&logo=gimp&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Heroku](https://img.shields.io/badge/Heroku-430098?style=flat&logo=heroku&logoColor=white)
-![Chakra-UI](https://img.shields.io/badge/Chakra--UI-319795?style=flat&logo=chakra-ui&logoColor=white)
+<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="35%" alt="Developer Working">
 
-```dart
-// tools_I_use organized
+<br>
 
-class About extends Me { 
-  const myTools = {  
-    "ProgramingLanguages" : { "Dart", "Go", "Python", "Javascript", "Java", "c++" },
-    "OtherLanguages" : { "HTML", "CSS", "Bash", "Json", "Markdown" },
-    "Database" : { "Firebase", "Sqlite", "PostgreSql" },
-    "Editors" : { "Vscode", "Xcode", "Sublime", "Neovim" },
-    "Platforms" : { "Mac", "GNU/Linux", "Windows" },
-    "OtherTools" : { "Git", "Figma", "Photoshop", "Gimp", "Lightroom" }
-  };
-}
-```
+[![GitHub](https://img.shields.io/badge/GitHub-jaberaltaheri-181717?style=for-the-badge&logo=github)](https://github.com/jaberaltaheri)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/jaber-altaheri-31b5a7438)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaber778172@gmail.com)
 
--  <img alt="GIF" src="https://github.com/SP-XD/SP-XD/blob/main/images/Developer.gif" width="25" /> &nbsp; I’m currently learning **Frappe**. <img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" alt="Penguin" width="15%" /><br>
-- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/hyperkitty.gif?raw=true" width="20" />&nbsp;&nbsp;&nbsp; I like exploring **GNU/Linux**. <br>
-- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif?raw=true" width="25" />&nbsp;&nbsp; Ask me about **Pc building, Movies, or anything**. <br>
-- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/letterbox.gif?raw=true" width="25" /> &nbsp; Find me on Telegram: **[丂𝙋⚡乂𝘿](https://t.me/spxd007)**<br>
-- &nbsp;&nbsp;<img src="https://github.com/SP-XD/SP-XD/blob/main/images/lightning.gif?raw=true" width="12" />&nbsp;&nbsp;&nbsp;&nbsp;Fun fact: Banging your head against a wall for one hour burns **150 calories**.<br>
-
-<div align="center" >
-<a  href="https://github.com/SP-XD">
-
-<img src="https://raw.githubusercontent.com/SP-XD/profile-summary-cards/master/profile-summary-card-output/nord_dark/3-stats.svg" width="32.5%">
-<img src="https://raw.githubusercontent.com/SP-XD/profile-summary-cards/master/profile-summary-card-output/nord_dark/1-repos-per-language.svg" width="32.5%">
-<img src="https://raw.githubusercontent.com/SP-XD/profile-summary-cards/master/profile-summary-card-output/nord_dark/2-most-commit-language.svg" width="32.5%">
-
-</a>
-
-<details>
-  <summary>More stats</summary>
-  
-<img align="center" src="https://raw.githubusercontent.com/SP-XD/profile-summary-cards/master/profile-summary-card-output/nord_dark/0-profile-details.svg" >
-
-</details>
-  
-<hr></hr>
-
-**Code Cycle**<br>
-
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png" width="10%" alt="Broken system!"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png" width="10%" alt="It's working!"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" width="10%" alt="It's working but you don't know how!"/><br>
-
-
-<!--img src="https://github.com/SP-XD/SP-XD/blob/main/images/this_page_is.gif?raw=true"  width="40%"/-->
+![Profile Views](https://komarev.com/ghpvc/?username=jaberaltaheri&style=flat-square&color=blue&label=PROFILE+VIEWS)
 
 </div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm **Jaber Saleh Ali Jaber Al-Taheri**, a third-year Bachelor's student in **Cybersecurity** at Saba Region University.
+
+🏆 **Second-ranked student in my academic cohort with a cumulative GPA of 89%.**
+
+I'm passionate about cybersecurity, software development, Linux systems, and artificial intelligence.
+
+I enjoy understanding how systems work internally, building practical software solutions, and exploring the intersection of AI and cybersecurity.
+
+### My Interests
+
+- 🔐 Cybersecurity and Operating System Security.
+- 🐧 Linux Administration (RHEL & Kali Linux).
+- 💻 Python, C++, SQL and Software Development.
+- 🌐 Web Development and Firebase Applications.
+- 🤖 Open-Source Large Language Models (LLMs).
+- 🧠 AI-powered Cybersecurity Applications.
+
+---
+
+## 🏆 Achievements
+
+- 🥈 **Second Place Academic Ranking** – Cybersecurity Program, Saba Region University (89% GPA).
+- 🤖 **Arabic AI Track Star** – Shiraa Hackathon 2026.
+- 🎓 Bachelor's Degree in Cybersecurity – Saba Region University (2024–2028).
+
+---
+
+## 🛠️ Technologies & Tools
+
+### 💻 Programming Languages
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white">
+</p>
+
+### 🔐 Cybersecurity & Operating Systems
+
+<p align="center">
+<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white">
+<img src="https://img.shields.io/badge/Red_Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white">
+<img src="https://img.shields.io/badge/GNU_Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+<img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white">
+</p>
+
+**Practical Experience:**
+
+- Linux Users and Groups Management.
+- File Permissions and Ownership.
+- Root Privileges and sudo.
+- Access Control Lists (ACLs).
+- Special Permissions.
+- Operating System Security Fundamentals.
+- Network Security and Analysis Fundamentals.
+
+### 🌐 Web Development & Databases
+
+<p align="center">
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black">
+<img src="https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black">
+<img src="https://img.shields.io/badge/Firebase_Authentication-FFCA28?style=for-the-badge&logo=firebase&logoColor=black">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+</p>
+
+### 🤖 Artificial Intelligence & LLMs
+
+<p align="center">
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white">
+<img src="https://img.shields.io/badge/Qwen-615EFF?style=for-the-badge">
+<img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge">
+</p>
+
+**Research Interests:**
+
+- Open-Source Large Language Models.
+- Local AI Deployment using Ollama.
+- LLM Analysis and Customization.
+- Specialized AI Assistants for Cybersecurity.
+- Generative AI and Arabic AI Applications.
+
+---
+
+## 🚀 Featured Projects
+
+### 🏫 1. School Management System
+
+![Project Status](https://img.shields.io/badge/Status-Published-success?style=flat-square)
+
+A multi-role web-based school management platform designed for administrators, students, and parents.
+
+**Key Features:**
+
+- Role-Based Authentication and Access Control.
+- Student Management.
+- Attendance and Grades Management.
+- Parent Dashboard and Student Profiles.
+- Notifications and Feedback System.
+- Firestore Security Rules.
+- Firebase Hosting Deployment.
+
+**Technologies:** HTML, CSS, JavaScript, Firebase Authentication, Cloud Firestore.
+
+🌐 **Live Demo:** [School Management System](https://studentsystem-8ef15.web.app)
+
+---
+
+### 🧾 2. Smart Notebook – Intelligent Accounting System
+
+![Project Status](https://img.shields.io/badge/Status-Under_Development-orange?style=flat-square)
+
+An intelligent accounting system designed to transform traditional paper-based business debt notebooks into digital records.
+
+**Key Features:**
+
+- Voice-Based Interaction.
+- Support for Colloquial Arabic.
+- Customer and Inventory Management.
+- Digital Debt Records.
+- Account Statements.
+- Offline Functionality.
+
+**Goal:** Simplifying business accounting through voice interaction and intelligent automation.
+
+---
+
+### 🤖 3. Cybersecurity AI Assistant
+
+![Project Status](https://img.shields.io/badge/Status-Research_&_Development-blue?style=flat-square)
+
+A personal research project focused on exploring and customizing open-source language models to develop a specialized cybersecurity assistant.
+
+**Research Areas:**
+
+- Technical Analysis of Existing LLMs.
+- Exploring Models such as Qwen.
+- Local Model Deployment using Ollama.
+- Model Customization and Behavioral Configuration.
+- AI Applications in Cybersecurity.
+
+**Goal:** Building a specialized AI assistant for cybersecurity learning, technical research, and security analysis.
+
+---
+
+## 🎓 Certifications & Training
+
+- **Red Hat System Administration** – Information Technology Institute (2026).
+- **Arabic Artificial Intelligence** – Master Educational Center (2026).
+- **Economic Feasibility Study Using AI** – Saba Region University (2026).
+- **Arabic AI Track Star** – Shiraa Hackathon (2026).
+
+---
+
+## 🔬 Current Learning & Exploration
+
+- Deepening my knowledge of Linux and Operating System Security.
+- Improving practical Cybersecurity and Network Analysis skills.
+- Exploring Open-Source AI Models and LLM Architectures.
+- Developing Specialized AI-Powered Applications.
+- Building Practical Software Solutions.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=jaberaltaheri&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaberaltaheri&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
+
+<br><br>
+
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=jaberaltaheri&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+
+</div>
+
+---
+
+## 💡 Beyond the Code
+
+- 🔍 I enjoy understanding how systems work internally.
+- 🐧 I enjoy exploring GNU/Linux environments.
+- 🧠 I'm interested in the future of Artificial Intelligence.
+- 🛠️ I believe practical experimentation is the best way to learn.
+- 🚀 I'm always looking for opportunities to build, research, and innovate.
+
+---
+
+<div align="center">
+
+### ⚡ Learn. Build. Analyze. Innovate.
+
+**"Technology is not just about writing code; it's about understanding problems and building meaningful solutions."**
+
+<br>
+
+<img src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif?raw=true" width="45" alt="Thank You">
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0077B6,100:00D9FF&height=120&section=footer" width="100%" alt="Footer">
+
+</div>
+
